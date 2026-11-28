@@ -1,6 +1,6 @@
 // Merriam-Webster Learner's Dictionary API
 // Get a free key at https://dictionaryapi.com (1,000 calls/day)
-const API_KEY = "YOUR_API_KEY_HERE";
+const API_KEY = "fb73fd39-7378-4c5e-aa5a-e1b3b790211f";
 const API_BASE = "https://www.dictionaryapi.com/api/v3/references/learners/json";
 
 // Fallback pool used if the API is unreachable or the key isn't set
